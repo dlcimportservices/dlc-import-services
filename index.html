@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DLC Import Services offers door-to-door shipping in Trinidad, plus facility maintenance services and quality car, tech, and electronics products." />
+  <meta name="theme-color" content="#0f172a" />
+  <title>DLC Import Services | Door-to-Door Shipping & Quality Imports</title>
+  <style>
+    :root{--bg:#0b1220;--panel:#111a2e;--panel-2:#0f172a;--text:#e5eefc;--muted:#a9b7d0;--brand:#7dd3fc;--brand-2:#38bdf8;--line:rgba(255,255,255,.09);--shadow:0 20px 60px rgba(0,0,0,.28);--radius:20px;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(1200px 600px at 20% 0%,#12213d 0%,var(--bg) 48%);color:var(--text);line-height:1.5}
+    img{max-width:100%;display:block}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}
+    .skip{position:absolute;left:-9999px;top:auto}.skip:focus{left:1rem;top:1rem;z-index:1000;background:#fff;color:#000;padding:.75rem 1rem;border-radius:.75rem}
+    .wrap{width:min(calc(100% - 2rem),var(--max));margin:0 auto}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    header{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}.brand{display:flex;align-items:center;gap:.85rem;font-weight:800;letter-spacing:.02em}.mark{width:2.6rem;height:2.6rem;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 10px 30px rgba(56,189,248,.25)}
+    nav ul{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;padding:0;margin:0}nav a{display:inline-flex;padding:.6rem .85rem;border-radius:999px;color:var(--muted)}nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.06);color:var(--text);outline:none}
+    main{padding:1.5rem 0 4rem}.hero{display:grid;gap:1rem;padding:1.25rem 0 2rem}.eyebrow{display:inline-flex;align-self:flex-start;padding:.4rem .75rem;border:1px solid var(--line);border-radius:999px;color:var(--brand);background:rgba(255,255,255,.03);font-size:.92rem}.hero h1{font-size:clamp(2.2rem,7vw,4.8rem);line-height:1.02;margin:0;max-width:10ch}.hero p{max-width:62ch;color:var(--muted);font-size:1.05rem;margin:0}.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.5rem}.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.9rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);font-weight:700}.btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#04111f;border:none}.btn:focus-visible,.card a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #fff;outline-offset:3px}
+    .grid{display:grid;gap:1rem}.cards{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.card,.panel{background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.card{overflow:hidden}.card .img{aspect-ratio:16/10;background:#16233d}.card img{width:100%;height:100%;object-fit:cover}.card .body,.panel{padding:1rem}.card h3,.panel h2{margin:.1rem 0 .35rem}.card p,.panel p,.small{color:var(--muted)}
+    .section{margin-top:1.25rem}.section h2{font-size:1.45rem;margin:0 0 .75rem}.services{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.service-list{display:grid;gap:.8rem}.service-item{padding:1rem;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.03)}.service-item strong{display:block;margin-bottom:.25rem}
+    .split{display:grid;gap:1rem}.contact{grid-template-columns:1.1fr .9fr}.form{display:grid;gap:.85rem}.field{display:grid;gap:.35rem}.field label{font-weight:600}.field input,.field textarea,.field select{width:100%;padding:.95rem 1rem;border-radius:14px;border:1px solid var(--line);background:#0b1427;color:var(--text)}.field textarea{min-height:140px;resize:vertical}
+    footer{padding:2rem 0 3rem;color:var(--muted);border-top:1px solid var(--line);margin-top:2rem}.footer-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}.meta{display:flex;gap:.8rem;flex-wrap:wrap}
+    .modal{position:fixed;inset:0;background:rgba(2,6,23,.68);display:none;place-items:center;padding:1rem;z-index:100}.modal[aria-hidden="false"]{display:grid}.modal-card{width:min(100%,760px);max-height:min(90vh,900px);overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1rem 1rem 0}.icon-btn{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);border-radius:999px;padding:.55rem .8rem}
+    .policy{padding:1rem 1rem 1.25rem}.policy h3{margin:1rem 0 .35rem}.hidden{display:none}
+    @media (min-width: 760px){.hero{grid-template-columns:1.15fr .85fr;align-items:end}.split,.contact{grid-template-columns:1fr 1fr}.card .body,.panel{padding:1.15rem}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap topbar">
+      <div class="brand" aria-label="DLC Import Services home">
+        <div class="mark" aria-hidden="true"></div>
+        <div>DLC Import Services</div>
+      </div>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#policy">Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <span class="eyebrow">Freeport, Trinidad</span>
+        <h1 id="hero-title">Door-to-door shipping and practical imports done properly.</h1>
+        <p>DLC Import Services supplies high-quality car accessories, electronics, and facility maintenance services for customers who want useful products without the fluff.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="tel:6816032">Call 681-6032</a>
+          <a class="btn" href="#contact">Request a quote</a>
+        </div>
+      </div>
+      <aside class="panel" aria-label="Business highlights">
+        <h2>What we handle</h2>
+        <p class="small">Best for customers who want car gear, tech, and maintenance support from one place.</p>
+        <div class="service-list" style="margin-top:.9rem">
+          <div class="service-item"><strong>Door-to-door shipping</strong><span class="small">Clear, direct import service for Trinidad.</span></div>
+          <div class="service-item"><strong>Facility maintenance</strong><span class="small">Pressure washing, repainting, transportation.</span></div>
+          <div class="service-item"><strong>Installation support</strong><span class="small">Camera supply and installation available.</span></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="products" class="section" aria-labelledby="products-title">
+      <h2 id="products-title">Featured products</h2>
+      <div class="grid cards">
+        <article class="card"><div class="img"><img src="https://images.unsplash.com/photo-1542365887-5b1e9dff0f64?auto=format&fit=crop&w=1200&q=80" alt="Car maintenance equipment on a workshop floor" loading="lazy"></div><div class="body"><h3>6 ton plastic car ramps</h3><p>Strong enough for serious use. No gimmicks.</p></div></article>
+        <article class="card"><div class="img"><img src="https://images.unsplash.com/photo-1602526432604-d2ff1f1f2c5a?auto=format&fit=crop&w=1200&q=80" alt="Portable electronics and tools laid out for sale" loading="lazy"></div><div class="body"><h3>Battery jump starters with compressors</h3><p>Portable, practical, and built for emergencies.</p></div></article>
+        <article class="card"><div class="img"><img src="https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=1200&q=80" alt="Modern headphones on a desk" loading="lazy"></div><div class="body"><h3>Lenovo GM2 Pro headsets</h3><p>Compact audio gear for everyday use.</p></div></article>
+        <article class="card"><div class="img"><img src="https://images.unsplash.com/photo-1516569422860-279bb6e5a90f?auto=format&fit=crop&w=1200&q=80" alt="Camera installed on the exterior of a building" loading="lazy"></div><div class="body"><h3>Techage cameras</h3><p>Supply and installation for security coverage.</p></div></article>
+        <article class="card"><div class="img"><img src="https://images.unsplash.com/photo-1581579186989-6f37f2f8a0ad?auto=format&fit=crop&w=1200&q=80" alt="Car detailing equipment cleaning a vehicle underside" loading="lazy"></div><div class="body"><h3>Pressure washer attachments</h3><p>Surface cleaners and undercarriage cleaners included.</p></div></article>
+        <article class="card"><div class="img"><img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=1200&q=80" alt="Smartphones displayed in a retail setting" loading="lazy"></div><div class="body"><h3>Certified pre-owned cellphones</h3><p>Quality-checked devices only. No junk.</p></div></article>
+      </div>
+    </section>
+
+    <section id="services" class="section split" aria-labelledby="services-title">
+      <div class="panel">
+        <h2 id="services-title">Services</h2>
+        <p>Keep the offer focused. Too many unrelated services would dilute trust, so this site groups them into shipping, products, and maintenance.</p>
+      </div>
+      <div class="panel">
+        <ul class="service-list" style="padding-left:0;list-style:none;margin:0">
+          <li class="service-item"><strong>Pressure washing</strong><span class="small">For residential and commercial surfaces.</span></li>
+          <li class="service-item"><strong>Repainting</strong><span class="small">Clean, functional finish work.</span></li>
+          <li class="service-item"><strong>Transportation</strong><span class="small">Move items and materials as needed.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="panel">
+        <h2 id="contact-title">Contact form</h2>
+        <p>For GitHub Pages, wire this form to a service like Formspree or your preferred static-form backend. Replace the placeholder action URL before launch.</p>
+        <form class="form" id="quote-form" action="https://formspree.io/f/your-id" method="POST">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" autocomplete="tel" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+          <div class="field"><label for="interest">What do you need?</label><select id="interest" name="interest" required><option value="">Select one</option><option>Shipping quote</option><option>Product inquiry</option><option>Facility maintenance</option><option>Camera installation</option></select></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <button class="btn primary" type="submit">Send message</button>
+          <p class="small">By submitting, you agree to be contacted about your request.</p>
+        </form>
+      </div>
+      <aside class="panel">
+        <h2>Direct contact</h2>
+        <p><strong>Location:</strong> Freeport, Trinidad</p>
+        <p><strong>Phone:</strong> <a href="tel:6816032">681-6032</a></p>
+        <p class="small">Fastest response: call first, then send the form with details and product name.</p>
+      </aside>
+    </section>
+
+    <section id="about" class="section split" aria-labelledby="about-title">
+      <div class="panel">
+        <h2 id="about-title">About us</h2>
+        <p>DLC Import Services exists to source practical, useful items and deliver them through a simple customer experience. We focus on quality, clear communication, and services that actually help people keep vehicles, homes, and workplaces running.</p>
+      </div>
+      <div class="panel">
+        <h2>Why this layout works</h2>
+        <p>It is minimalist on purpose, with no bloated animations, no heavy frameworks, and no pointless sections pretending to be strategy.</p>
+      </div>
+    </section>
+
+    <section id="policy" class="section">
+      <div class="panel">
+        <h2>Shipping policy and disclaimer</h2>
+        <p class="small">This is a generic policy page for formality, not legal advice.</p>
+        <button class="btn" type="button" id="open-policy">Read policy</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <strong>DLC Import Services</strong>
+        <div class="small">Freeport, Trinidad</div>
+      </div>
+      <div class="meta">
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:6816032">681-6032</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="policy-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="policy-title">
+    <div class="modal-card" tabindex="-1">
+      <div class="modal-head">
+        <h2 id="policy-title" style="margin:0;padding:1rem 0 0 0">Shipping policy disclaimer</h2>
+        <button class="icon-btn" type="button" id="close-policy" aria-label="Close policy">Close</button>
+      </div>
+      <div class="policy">
+        <h3>General disclaimer</h3>
+        <p>This website is provided for general information only. Product availability, shipping times, prices, and service outcomes may change without notice.</p>
+        <h3>Shipping terms</h3>
+        <p>Door-to-door shipping depends on item type, origin, carrier handling, customs, and local delivery conditions. Customers are responsible for providing accurate item details and any requested documentation.</p>
+        <h3>Product condition</h3>
+        <p>Certified pre-owned items are inspected to the best of our ability, but no warranty is implied unless stated in writing. Used items may show normal wear.</p>
+        <h3>Limitation</h3>
+        <p>DLC Import Services is not responsible for delays caused by third parties, customs processing, incorrect customer information, or events outside our control.</p>
+        <h3>Legal note</h3>
+        <p>This page is a plain-language disclaimer for website protection and should be reviewed by a qualified attorney before business launch.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('policy-modal');
+    const openBtn = document.getElementById('open-policy');
+    const closeBtn = document.getElementById('close-policy');
+    const focusables = () => modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+    let lastFocus;
+    function openModal(){lastFocus=document.activeElement;modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';closeBtn.focus()}
+    function closeModal(){modal.setAttribute('aria-hidden','true');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+    openBtn.addEventListener('click',openModal);closeBtn.addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(modal.getAttribute('aria-hidden')==='false'&&e.key==='Escape')closeModal();if(modal.getAttribute('aria-hidden')==='false'&&e.key==='Tab'){const f=[...focusables()];const first=f[0],last=f[f.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
+    document.getElementById('quote-form').addEventListener('submit',e=>{if(e.target.action.includes('your-id')){e.preventDefault();alert('Replace the Formspree action URL before launch.')}});
+  </script>
+</body>
+</html>
